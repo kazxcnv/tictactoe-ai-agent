@@ -9,7 +9,7 @@ Unfair mode (the AI expands the board when you threaten to win), adjustable AI d
 and an evaluation script comparing the agent against random play.
 
 ## Live demo
-<PASTE YOUR STREAMLIT APP LINK HERE>
+(https://tictactoe-ai-agent.streamlit.app/)
 
 ## Project files
 | File | Purpose |
