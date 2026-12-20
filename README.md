@@ -33,6 +33,6 @@ python tictactoe_agent.py --eval
 In Jupyter: open `tictactoe_project.ipynb` and run the cells.
 
 ## Group members
-- <Name 1>
-- <Name 2>
-- <Name 3>
+- Sheza Shaheen
+- Aliza Tariq
+- Aisha Kazmmi
