@@ -20,11 +20,6 @@ and an evaluation script comparing the agent against random play.
 | `requirements.txt` | Python dependencies for the web app |
 
 ## Run it yourself
-Web version:
-```
-pip install -r requirements.txt
-streamlit run app.py
-```
 Desktop version (Tkinter window) or evaluation:
 ```
 python tictactoe_agent.py
